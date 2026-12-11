@@ -1,4 +1,259 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "NTUA_H4CK 2024",
+          "path": "competitions/ntua-h4ck/2024",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "ntua-h4ck-2024-main-crypto-001",
+                  "name": "Factoring_Expert",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/crypto/001-factoring-expert",
+                  "slug": "001-factoring-expert"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ntua-h4ck-2024-main-crypto-002",
+                  "name": "Letter_from_Santa",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/crypto/002-letter-from-santa",
+                  "slug": "002-letter-from-santa"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ntua-h4ck-2024-main-crypto-003",
+                  "name": "New_Laptop",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/crypto/003-new-laptop",
+                  "slug": "003-new-laptop"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ntua-h4ck-2024-main-crypto-004",
+                  "name": "RSA_se_olous_RSei",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/crypto/004-rsa-se-olous-rsei",
+                  "slug": "004-rsa-se-olous-rsei"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ntua-h4ck-2024-main-crypto-005",
+                  "name": "Secure_Encryption_Service",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/crypto/005-secure-encryption-service",
+                  "slug": "005-secure-encryption-service"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ntua-h4ck-2024-main-crypto-006",
+                  "name": "hashmash",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/crypto/006-hashmash",
+                  "slug": "006-hashmash"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ntua-h4ck-2024-main-crypto-007",
+                  "name": "warmup_rsa",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/crypto/007-warmup-rsa",
+                  "slug": "007-warmup-rsa"
+                },
+                {
+                  "category": "crypto",
+                  "id": "ntua-h4ck-2024-main-crypto-008",
+                  "name": "wishcAErdS",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/crypto/008-wishcaerds",
+                  "slug": "008-wishcaerds"
+                },
+                {
+                  "category": "forensics",
+                  "id": "ntua-h4ck-2024-main-forensics-001",
+                  "name": "Browser_Passwords",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/forensics/001-browser-passwords",
+                  "slug": "001-browser-passwords"
+                },
+                {
+                  "category": "forensics",
+                  "id": "ntua-h4ck-2024-main-forensics-002",
+                  "name": "Christmas_Confession",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/forensics/002-christmas-confession",
+                  "slug": "002-christmas-confession"
+                },
+                {
+                  "category": "forensics",
+                  "id": "ntua-h4ck-2024-main-forensics-003",
+                  "name": "Defender_Encrypted",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/forensics/003-defender-encrypted",
+                  "slug": "003-defender-encrypted"
+                },
+                {
+                  "category": "forensics",
+                  "id": "ntua-h4ck-2024-main-forensics-004",
+                  "name": "ICMP_Party",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/forensics/004-icmp-party",
+                  "slug": "004-icmp-party"
+                },
+                {
+                  "category": "forensics",
+                  "id": "ntua-h4ck-2024-main-forensics-005",
+                  "name": "Saving_Christmas_1",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/forensics/005-saving-christmas-1",
+                  "slug": "005-saving-christmas-1"
+                },
+                {
+                  "category": "misc",
+                  "id": "ntua-h4ck-2024-main-misc-001",
+                  "name": "Armor",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/misc/001-armor",
+                  "slug": "001-armor"
+                },
+                {
+                  "category": "misc",
+                  "id": "ntua-h4ck-2024-main-misc-002",
+                  "name": "Baby_Prison",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/misc/002-baby-prison",
+                  "slug": "002-baby-prison"
+                },
+                {
+                  "category": "misc",
+                  "id": "ntua-h4ck-2024-main-misc-003",
+                  "name": "Backdoored_Calculator",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/misc/003-backdoored-calculator",
+                  "slug": "003-backdoored-calculator"
+                },
+                {
+                  "category": "misc",
+                  "id": "ntua-h4ck-2024-main-misc-004",
+                  "name": "Challenge_Ideas",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/misc/004-challenge-ideas",
+                  "slug": "004-challenge-ideas"
+                },
+                {
+                  "category": "misc",
+                  "id": "ntua-h4ck-2024-main-misc-005",
+                  "name": "Gift_Wrapping",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/misc/005-gift-wrapping",
+                  "slug": "005-gift-wrapping"
+                },
+                {
+                  "category": "misc",
+                  "id": "ntua-h4ck-2024-main-misc-006",
+                  "name": "Learn",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/misc/006-learn",
+                  "slug": "006-learn"
+                },
+                {
+                  "category": "misc",
+                  "id": "ntua-h4ck-2024-main-misc-007",
+                  "name": "Snekbox",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/misc/007-snekbox",
+                  "slug": "007-snekbox"
+                },
+                {
+                  "category": "misc",
+                  "id": "ntua-h4ck-2024-main-misc-008",
+                  "name": "na_kopso_glyko",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/misc/008-na-kopso-glyko",
+                  "slug": "008-na-kopso-glyko"
+                },
+                {
+                  "category": "pwn",
+                  "id": "ntua-h4ck-2024-main-pwn-001",
+                  "name": "Candy_Shop",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/pwn/001-candy-shop",
+                  "slug": "001-candy-shop"
+                },
+                {
+                  "category": "pwn",
+                  "id": "ntua-h4ck-2024-main-pwn-002",
+                  "name": "Stackman",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/pwn/002-stackman",
+                  "slug": "002-stackman"
+                },
+                {
+                  "category": "pwn",
+                  "id": "ntua-h4ck-2024-main-pwn-003",
+                  "name": "wiSh_card",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/pwn/003-wish-card",
+                  "slug": "003-wish-card"
+                },
+                {
+                  "category": "rev",
+                  "id": "ntua-h4ck-2024-main-rev-001",
+                  "name": "Effortless_Security",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/rev/001-effortless-security",
+                  "slug": "001-effortless-security"
+                },
+                {
+                  "category": "rev",
+                  "id": "ntua-h4ck-2024-main-rev-002",
+                  "name": "POP",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/rev/002-pop",
+                  "slug": "002-pop"
+                },
+                {
+                  "category": "rev",
+                  "id": "ntua-h4ck-2024-main-rev-003",
+                  "name": "meow",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/rev/003-meow",
+                  "slug": "003-meow"
+                },
+                {
+                  "category": "rev",
+                  "id": "ntua-h4ck-2024-main-rev-004",
+                  "name": "onelinerev",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/rev/004-onelinerev",
+                  "slug": "004-onelinerev"
+                },
+                {
+                  "category": "rev",
+                  "id": "ntua-h4ck-2024-main-rev-005",
+                  "name": "tangled",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/rev/005-tangled",
+                  "slug": "005-tangled"
+                },
+                {
+                  "category": "web",
+                  "id": "ntua-h4ck-2024-main-web-001",
+                  "name": "Notes",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/web/001-notes",
+                  "slug": "001-notes"
+                },
+                {
+                  "category": "web",
+                  "id": "ntua-h4ck-2024-main-web-002",
+                  "name": "Pinger",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/web/002-pinger",
+                  "slug": "002-pinger"
+                },
+                {
+                  "category": "web",
+                  "id": "ntua-h4ck-2024-main-web-003",
+                  "name": "Santas_Lists",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/web/003-santas-lists",
+                  "slug": "003-santas-lists"
+                },
+                {
+                  "category": "web",
+                  "id": "ntua-h4ck-2024-main-web-004",
+                  "name": "Wish_Cards",
+                  "path": "competitions/ntua-h4ck/2024/rounds/main/web/004-wish-cards",
+                  "slug": "004-wish-cards"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/ntua-h4ck/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        }
+      ],
+      "id": "ntua-h4ck",
+      "name": "NTUA_H4CK",
+      "path": "competitions/ntua-h4ck"
+    }
+  ],
   "schema_version": "1.0"
 }
